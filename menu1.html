@@ -1,0 +1,242 @@
+ <!DOCTYPE html>
+ <html>
+ 
+ <head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>FOOD MENU</title>
+   <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+   <style>
+     body {
+       margin: 0;
+       font-family: 'Charis SIL', serif;
+     }
+     
+     .header {
+       background: black;
+       color: white;
+       text-align: center;
+       padding: 50px 0;
+     }
+     
+     .h1 {
+       margin: 0;
+     }
+     
+     .home {
+       background: url(img.jpg) center/cover no-repeat;
+       padding: 180px 20px;
+       color: white;
+       text-align: center;
+       position: relative;
+     }
+     
+     .home:after {
+       content: "";
+       background: black;
+       inset: 0;
+       opacity: 0.45;
+       position: absolute;
+     }
+     
+     .home h2,
+     .home p {
+       position: relative;
+       z-index: 1;
+       margin: 0;
+     }
+     
+     .home h2 {
+       font-size: 60px;
+     }
+     
+     .home p {
+       font-size: 20px;
+       margin-top: 10px;
+     }
+     
+     .container-title {
+       padding: 20px;
+     }
+     
+     .container-title h3 {
+       font-size: 30px;
+       margin: 0;
+     }
+     
+     /* Sabhi Cards ke liye ek hi class */
+     .card-wrapper {
+       display: flex;
+       flex-wrap: wrap;
+       /* Isse cards niche shift ho jayenge agar jagah kam hogi */
+       justify-content: center;
+       gap: 30px;
+       padding: 20px;
+       margin: 10px;
+     }
+     
+     .card {
+       display: flex;
+       width: 100%;
+       max-width: 440px;
+       /* Fixed width ki jagah max-width */
+       height: 320px;
+       border-radius: 20px;
+       box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+       overflow: hidden;
+       margin: 20px 0;
+       
+     }
+     
+     .card img {
+       height: 150px;
+       width: 150px;
+       margin-left: 20px;
+       margin-top: 20px;
+       border-radius: 20px;
+       object-fit: cover;
+     }
+     
+     .card h3 {
+       font-size: 40px;
+       margin-left: 20px;
+       margin-top: 10px;
+     }
+     
+     .card-info {
+       display: flex;
+       flex-direction: column;
+       /* Isse text upar-niche ho jayega */
+       justify-content: center;
+       padding-right: 10px;
+     }
+     
+     .card-info h3 {
+       margin-top: 0;
+       font-size: 30px;
+     }
+     
+     .card-info p {
+       margin: 5px 10px;
+       /* Pizza aur Price ke beech thodi jagah */
+       font-size: 14px;
+       color: #555;
+     }
+     
+     .order-btn {
+       margin-top: 5px;
+       padding: 10px 20px;
+       background-color: black;
+       color: white;
+       border: none;
+       border-radius: 5px;
+       cursor: pointer;
+       font-family: 'Charis SIL', serif;
+       font-weight: bold;
+       width: fit-content;
+       /* Jitna text hai utna hi bada button */
+       
+       /* Button ko niche kone mein lane ke liye ye use karein */
+       align-self: flex-end;
+       
+       transition: 0.3s;
+       /* Smooth color change ke liye */
+     }
+     
+     .order-btn:hover {
+       background-color: #333;
+       /* Mouse le jane par thoda grey ho jayega */
+       transform: scale(1.05);
+       /* Thoda sa bada dikhega */
+     }
+   </style>
+ </head>
+ 
+ <body>
+   
+   <div class="header">
+     <h1 class="h1">THE CHEF'S SPECIAL</h1>
+   </div>
+   
+   <div class="home">
+     <h2>Welcome To Our Kitchen</h2>
+     <p>Taste the difference</p>
+   </div>
+   
+   <div class="container-title">
+     <h3>Food-card container</h3>
+   </div>
+   
+   <div class="card-wrapper">
+     <div class="card">
+       <img src="img2.jpg" alt="Pizza">
+       
+       <div class="card-info">
+         <h3>Margheliia Pizza</h3>
+         <p>Authentic wood-fired pizza with fresh mozzarella, rich tomato sauce, and garden-fresh basil leaves."</p>
+         <span>Price: Rs. 500/-</span>
+         <button class="order-btn">ORDER NOW</button>
+       </div>
+     </div>
+     
+     <div class="card">
+       <img src="img3.jpg" alt="Pizza">
+       <div class="card-info">
+         <h3>Classic Burger</h3>
+         <p>Juicy beef patty topped with melted cheddar cheese, fresh lettuce, tomatoes, and sliced onions on a toasted sesame seed bun."</p>
+         <span>Price: Rs. 450/-</span>
+         <button class="order-btn">ORDER NOW</button>
+         
+       </div>
+     </div>
+     
+     <div class="card">
+       <img src="img4.jpg" alt="Pizza">
+       
+       <div class="card-info">
+         <h3>Grilled Steak</h3>
+         <p>Premium ribeye steak seasoned with sea salt and rosemary, grilled to perfection and served with roasted baby potatoes."
+         </p>
+         <span>Price: Rs. 700/-</span>
+         <button class="order-btn">ORDER NOW</button>
+         
+       </div>
+     </div>
+     <div class="card">
+       <img src="img5.jpg" alt="Pizza">
+       
+       <div class="card-info">
+         <h3>Spaghetti Lava Cake
+         </h3>
+         <p>A rich chocolate lava cake topped with delicate sweet strands, fresh strawberries, and a dusting of sugar."</p>
+         <span>Price: Rs. 450/-</span>
+         <button class="order-btn">ORDER NOW</button>
+         
+       </div>
+     </div>
+     <div class="card">
+       <img src="img6.jpg" alt="Pizza">
+       
+       <div class="card-info">
+         <h3>Taco Trio</h3>
+         <p>A delicious assortment of three street-style tacos with seasoned meat and fresh salsa.</p>
+         <span>Price: Rs. 400/-</span>
+         <button class="order-btn">ORDER NOW</button>
+         
+       </div>
+     </div>
+     <div class="card">
+       <img src="img7.jpg" alt="Pizza">
+       
+       <div class="card-info">
+         <h3>Vegart Platter</h3>
+         <p>Freshly carved vegetables, assorted dips, and healthy greens served beautifully.</p>
+         <span> Price: Rs. 550/-</span>
+         <button class="order-btn">ORDER NOW</button>
+         
+       </div>
+     </div>
+</div>
+ </body>
+ 
+ </html>
